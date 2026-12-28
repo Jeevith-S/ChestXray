@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-This project is an AI-powered Chest X-ray Disease Detection system that predicts **14 thoracic diseases** from Chest X-ray images using a **DenseNet121** deep learning model. The system also provides:
+This project is an AI-powered Chest X-ray Disease Detection system that predicts **14 thoracic diseases** from Chest X-ray images using a **DenseNet121** deep learning model. It is served through a FastAPI backend, with FAISS-based RAG and Gemini report generation. The system also provides:
 
 - 🔥 Grad-CAM visualization for explainability
 - 🤖 Gemini AI-generated medical explanation
